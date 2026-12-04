@@ -1,7 +1,14 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "buildCommand": "",
-  "installCommand": "",
-  "outputDirectory": "public"
+  "services": {
+    "passport-app": {
+      "root": "vercel-websites/passport-app",
+      "runtime": "node"
+    },
+    "passport-gallery": {
+      "root": "vercel-websites/passport-gallery",
+      "runtime": "node"
+    }
+  },
+  "rewrites": []
 }
