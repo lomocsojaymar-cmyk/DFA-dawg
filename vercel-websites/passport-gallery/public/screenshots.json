@@ -1,0 +1,200 @@
+[
+  {
+    "file": "01-home.png",
+    "label": "Homepage",
+    "width": 1440,
+    "url": "home"
+  },
+  {
+    "file": "02-requirements.png",
+    "label": "First-time adult requirements",
+    "width": 1440,
+    "url": "requirements"
+  },
+  {
+    "file": "03-renewal.png",
+    "label": "Adult renewal",
+    "width": 1440,
+    "url": "requirements"
+  },
+  {
+    "file": "04-child.png",
+    "label": "Child applicant",
+    "width": 1440,
+    "url": "requirements"
+  },
+  {
+    "file": "05-special.png",
+    "label": "Special cases",
+    "width": 1440,
+    "url": "requirements"
+  },
+  {
+    "file": "06-locations.png",
+    "label": "Office directory",
+    "width": 1440,
+    "url": "locations"
+  },
+  {
+    "file": "07-office-empty.png",
+    "label": "Office search: no results",
+    "width": 1440,
+    "url": "locations"
+  },
+  {
+    "file": "08-prepare.png",
+    "label": "Booking: preparation & consent",
+    "width": 1440,
+    "url": "book/prepare"
+  },
+  {
+    "file": "09-book-office.png",
+    "label": "Booking: choose office",
+    "width": 1440,
+    "url": "book/office"
+  },
+  {
+    "file": "10-schedule.png",
+    "label": "Booking: keyboard-accessible calendar",
+    "width": 1440,
+    "url": "book/schedule"
+  },
+  {
+    "file": "11-schedule-selected.png",
+    "label": "Booking: selected date & time",
+    "width": 1440,
+    "url": "book/schedule"
+  },
+  {
+    "file": "12-applicant.png",
+    "label": "Booking: applicant form",
+    "width": 1440,
+    "url": "book/details"
+  },
+  {
+    "file": "13-form-errors.png",
+    "label": "Booking: linked field-error recovery",
+    "width": 1440,
+    "url": "book/details"
+  },
+  {
+    "file": "14-review.png",
+    "label": "Booking: review & edit",
+    "width": 1440,
+    "url": "book/review"
+  },
+  {
+    "file": "15-confirmation.png",
+    "label": "Booking: demo confirmation",
+    "width": 1440,
+    "url": "confirmation"
+  },
+  {
+    "file": "16-manage-details.png",
+    "label": "Manage: appointment details",
+    "width": 1440,
+    "url": "manage"
+  },
+  {
+    "file": "17-reschedule.png",
+    "label": "Manage: choose a replacement schedule",
+    "width": 1440,
+    "url": "manage"
+  },
+  {
+    "file": "18-rescheduled.png",
+    "label": "Manage: reschedule success",
+    "width": 1440,
+    "url": "manage"
+  },
+  {
+    "file": "19-cancel-confirmation.png",
+    "label": "Manage: cancellation confirmation",
+    "width": 1440,
+    "url": "manage"
+  },
+  {
+    "file": "20-cancelled.png",
+    "label": "Manage: cancelled state",
+    "width": 1440,
+    "url": "manage"
+  },
+  {
+    "file": "21-manage-lookup.png",
+    "label": "Manage: appointment lookup",
+    "width": 1440,
+    "url": "manage"
+  },
+  {
+    "file": "22-help.png",
+    "label": "Searchable help & support",
+    "width": 1440,
+    "url": "help"
+  },
+  {
+    "file": "23-payments.png",
+    "label": "Fees & payment guidance",
+    "width": 1440,
+    "url": "payments"
+  },
+  {
+    "file": "24-advisories.png",
+    "label": "Travel reminders",
+    "width": 1440,
+    "url": "advisories"
+  },
+  {
+    "file": "25-privacy.png",
+    "label": "Privacy & accessibility",
+    "width": 1440,
+    "url": "privacy"
+  },
+  {
+    "file": "26-sources.png",
+    "label": "Sources & design rationale",
+    "width": 1440,
+    "url": "sources"
+  },
+  {
+    "file": "27-group-details.png",
+    "label": "Booking: group applicant details",
+    "width": 1440,
+    "url": "book/details"
+  },
+  {
+    "file": "28-mobile-home.png",
+    "label": "Mobile: homepage",
+    "width": 390,
+    "url": "home"
+  },
+  {
+    "file": "29-mobile-requirements.png",
+    "label": "Mobile: requirements",
+    "width": 390,
+    "url": "requirements"
+  },
+  {
+    "file": "30-mobile-schedule.png",
+    "label": "Mobile: schedule",
+    "width": 390,
+    "url": "book/schedule"
+  },
+  {
+    "file": "31-mobile-form.png",
+    "label": "Mobile: applicant form",
+    "width": 390,
+    "url": "book/details"
+  },
+  {
+    "file": "32-mobile-help.png",
+    "label": "Mobile: help",
+    "width": 390,
+    "url": "help"
+  },
+  {
+    "file": "33-narrow-large-text.png",
+    "label": "320px schedule with larger text",
+    "width": 320,
+    "url": "book/schedule"
+  }
+]
